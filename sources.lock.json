@@ -5,17 +5,17 @@
       "name": "FinanceGlobal",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-finance.mrs",
       "destination": "rules/category-finance.mrs",
-      "size": 5342,
-      "sha256": "48261b83e3002287d5668df7d6bf5a2fcf36879c104b302deae9c2f976906cf1",
-      "updated_at": "2026-10-28T09:46:21+00:00"
+      "size": 5377,
+      "sha256": "bd962d3a8d8869210b9980ebc7123395d2fdf826d92885a0f90dbf8cd38c0258",
+      "updated_at": "2026-11-16T11:32:38+00:00"
     },
     {
       "name": "CryptoGlobal",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.mrs",
       "destination": "rules/category-cryptocurrency.mrs",
       "size": 2338,
-      "sha256": "1eeafd495342499595b7bc51d66cb624e8ff9a718688165201218189bced5cd9",
-      "updated_at": "2026-10-23T08:37:08+00:00"
+      "sha256": "27ab27ff6589ab0e70bb591141d1f9d05609baff6c9aed148db2189da4c7a562",
+      "updated_at": "2026-11-16T11:32:38+00:00"
     }
   ]
 }
