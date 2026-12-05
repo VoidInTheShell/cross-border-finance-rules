@@ -13,9 +13,9 @@
       "name": "CryptoGlobal",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.mrs",
       "destination": "rules/category-cryptocurrency.mrs",
-      "size": 2338,
-      "sha256": "27ab27ff6589ab0e70bb591141d1f9d05609baff6c9aed148db2189da4c7a562",
-      "updated_at": "2026-11-16T11:32:38+00:00"
+      "size": 2432,
+      "sha256": "25bc6f467711293ef03c64f7ba9e70fd46adf215f7b4827a01545b736f67b01e",
+      "updated_at": "2026-12-05T12:05:48+00:00"
     }
   ]
 }
