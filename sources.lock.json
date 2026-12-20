@@ -5,9 +5,9 @@
       "name": "FinanceGlobal",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-finance.mrs",
       "destination": "rules/category-finance.mrs",
-      "size": 5430,
-      "sha256": "0c7675e51120ee8f0e30f9001a3884fb7c7fdb8f18eb9d0cb7fed8ddd484f39c",
-      "updated_at": "2026-12-15T23:17:59+00:00"
+      "size": 11649,
+      "sha256": "1b4f9387ddbade1f359759ad06df0bae4f17c44de3e62000c7267efba2e120c7",
+      "updated_at": "2026-12-20T09:28:53+00:00"
     },
     {
       "name": "CryptoGlobal",
